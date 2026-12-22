@@ -1,0 +1,18 @@
+# Datasheet / uretici PDF'leri (yeniden dagitim yok, yerelde tutulur)
+arastirma/**/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad gecici / kullaniciya ozel dosyalar
+*.lck
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*.bak
+
+# Eski yedekler
+_YEDEK_*

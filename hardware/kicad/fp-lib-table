@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "FLYIST") (type "KiCad") (uri "${KIPRJMOD}/lib/FLYIST.pretty") (options "") (descr "FLYIST proje ayak izleri (EasyEDA Pro aktarimi)"))
+)
